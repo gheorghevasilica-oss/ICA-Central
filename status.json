@@ -1,11 +1,29 @@
 {
-  "analysis_id": "f51c0d274883260c5fc0",
-  "generated_utc": "2026-12-16T11:33:10.535854+00:00",
+  "analysis_id": "4a3bec6d67326c9c4216",
+  "generated_utc": "2026-12-16T12:51:07.466106+00:00",
   "ica_daily_data_utc": "2026-12-15T21:00:00+00:00",
   "ica_freshness": "RECENT_ARCHIVE",
   "mfi_latest_market_bar_utc": "2026-12-16T01:00:00+00:00",
   "mfi_latest_capture_utc": "2026-12-16T10:40:17.309764+00:00",
   "mfi_authority": "SHADOW",
   "production": "NO_GO",
-  "validated_opportunities": 0
+  "validated_opportunities": 0,
+  "pre_earnings": {
+    "confirmed": 19,
+    "estimated": 124,
+    "screen_price_only": 26,
+    "screen_due": 26,
+    "review_due": 2,
+    "full_reviews": 0,
+    "unknown": 35,
+    "universe": 510,
+    "issuer_history_8plus": 14,
+    "price_windows_8plus": 0,
+    "screen_with_financials": 26,
+    "screen_issuers": 26,
+    "review_issuers": 2,
+    "screen_complete": 0
+  },
+  "ddr_current_252": 70,
+  "c3_daily": 526
 }
