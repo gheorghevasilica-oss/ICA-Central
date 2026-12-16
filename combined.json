@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "analysis_id": "3758bc69b2d735744756",
-  "previous_analysis_id": "515ff1898833ea342135",
-  "generated_utc": "2026-12-16T11:31:44.918605+00:00",
+  "analysis_id": "f51c0d274883260c5fc0",
+  "previous_analysis_id": "9236228652e59649f9d5",
+  "generated_utc": "2026-12-16T11:33:10.535854+00:00",
   "data_as_of_utc": "2026-12-15T21:00:00+00:00",
   "market_session": "PREMARKET",
   "coverage": {
@@ -598,11 +598,18 @@
       ]
     },
     "RCCC": {
-      "status": "BLOCKED_FORECAST",
-      "authority": "NONE",
+      "status": "EXECUTED_E0_BASELINE",
+      "authority": "RESEARCH_ONLY",
       "target_code_version": "0.4.0",
-      "code_sha256": "c8bf9781e06a72fe0523655f7fe8eec57aee2ca777665d8ee89e1a2234bf0d5a",
-      "reason": "Realized-target implementation located. Original forecasting and lifecycle state are not integrated."
+      "code_sha256": "709d9c2ccdaea56a7431e27dac6e2e1388c1171949de030d38dea8b13acbfdb4",
+      "reason": "Frozen historical projection. E1–E3 and prospective validation remain open.",
+      "capture_utc": "2026-12-16T11:32:31.890219+00:00",
+      "model": "RCCC_E0_RECENT",
+      "support_rows": 90,
+      "support_events": 23,
+      "latest_terminal_session": "2026-09-01",
+      "historical_median_return_fraction": 0.035870745161950435,
+      "forecast_status": "OK"
     }
   },
   "mfi_component_results": {
