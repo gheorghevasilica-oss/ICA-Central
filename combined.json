@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "analysis_id": "e5c186c59089a2305afd",
-  "previous_analysis_id": "8c7a9af26e5c13ff3c5b",
-  "generated_utc": "2026-12-16T11:29:27.627656+00:00",
+  "analysis_id": "3758bc69b2d735744756",
+  "previous_analysis_id": "515ff1898833ea342135",
+  "generated_utc": "2026-12-16T11:31:44.918605+00:00",
   "data_as_of_utc": "2026-12-15T21:00:00+00:00",
   "market_session": "PREMARKET",
   "coverage": {
@@ -171,14 +171,122 @@
       "reason": "Versioned comparison state and refresh evidence are absent from Central."
     },
     "PED": {
-      "status": "BLOCKED",
-      "authority": "NONE",
-      "reason": "The authoritative historical bridge and forward-lock evidence are unavailable."
+      "status": "EXECUTED_FORWARD_LOCK_REVIEW",
+      "authority": "SHADOW",
+      "code_sha256": "6e5b58f93a5514e239fd151a074d522d33667cb47b445ea18579cff23e25671d",
+      "capture_utc": "2026-12-16T11:31:05.765046+00:00",
+      "bridge_present": true,
+      "historical_verdict": "NOT_ESTABLISHED",
+      "ready_for_forward_lock": false,
+      "human_review_gate": false,
+      "edge_claim": "NOT_ESTABLISHED"
     },
     "PRR": {
-      "status": "BLOCKED",
-      "authority": "NONE",
-      "reason": "The evidence database contract for event, price and target history is not migrated."
+      "status": "EXECUTED_ARCHIVAL_EVIDENCE",
+      "authority": "RESEARCH_ONLY",
+      "code_sha256": "8f8c5e661faa81553d65216ddc0cadc4330615e392a5e76aa1c36ced6941f310",
+      "capture_utc": "2026-12-16T11:31:05.765046+00:00",
+      "event_cutoff": "2026-12-16",
+      "event_count": 25,
+      "ticker_count": 7,
+      "complete_events": 0,
+      "probabilities": "FORBIDDEN_INSUFFICIENT_VALIDATION",
+      "results": [
+        {
+          "ticker": "CIEN",
+          "event_count": 4,
+          "ready_event_count": 0,
+          "trigger_match_count": 0,
+          "blocker_counts": {
+            "MISSING_63_SESSION_RECOVERY_PATH": 4,
+            "MISSING_FIRST_POST_REPORT_PRICE": 3,
+            "MISSING_IMMEDIATE_PRE_REPORT_PRICE": 1,
+            "MISSING_INITIAL_ANALYST_TARGET_SNAPSHOT": 1,
+            "MISSING_NORMALIZED_OPTIONS_EVIDENCE": 4,
+            "MISSING_TARGET_REVISION_SERIES": 4
+          },
+          "treatment_rule": "IDENTICAL_MECHANICAL_RULE_NO_MANUAL_PRIORITY"
+        },
+        {
+          "ticker": "CRDO",
+          "event_count": 4,
+          "ready_event_count": 0,
+          "trigger_match_count": 0,
+          "blocker_counts": {
+            "MISSING_63_SESSION_RECOVERY_PATH": 4,
+            "MISSING_FIRST_POST_REPORT_PRICE": 4,
+            "MISSING_NORMALIZED_OPTIONS_EVIDENCE": 4,
+            "MISSING_TARGET_REVISION_SERIES": 4
+          },
+          "treatment_rule": "IDENTICAL_MECHANICAL_RULE_NO_MANUAL_PRIORITY"
+        },
+        {
+          "ticker": "DELL",
+          "event_count": 3,
+          "ready_event_count": 0,
+          "trigger_match_count": 0,
+          "blocker_counts": {
+            "MISSING_63_SESSION_RECOVERY_PATH": 3,
+            "MISSING_FIRST_POST_REPORT_PRICE": 3,
+            "MISSING_NORMALIZED_OPTIONS_EVIDENCE": 3,
+            "MISSING_TARGET_REVISION_SERIES": 3
+          },
+          "treatment_rule": "IDENTICAL_MECHANICAL_RULE_NO_MANUAL_PRIORITY"
+        },
+        {
+          "ticker": "MRVL",
+          "event_count": 4,
+          "ready_event_count": 0,
+          "trigger_match_count": 0,
+          "blocker_counts": {
+            "MISSING_63_SESSION_RECOVERY_PATH": 4,
+            "MISSING_FIRST_POST_REPORT_PRICE": 4,
+            "MISSING_NORMALIZED_OPTIONS_EVIDENCE": 4,
+            "MISSING_TARGET_REVISION_SERIES": 4
+          },
+          "treatment_rule": "IDENTICAL_MECHANICAL_RULE_NO_MANUAL_PRIORITY"
+        },
+        {
+          "ticker": "MU",
+          "event_count": 4,
+          "ready_event_count": 0,
+          "trigger_match_count": 0,
+          "blocker_counts": {
+            "MISSING_63_SESSION_RECOVERY_PATH": 4,
+            "MISSING_FIRST_POST_REPORT_PRICE": 4,
+            "MISSING_IMMEDIATE_PRE_REPORT_PRICE": 1,
+            "MISSING_NORMALIZED_OPTIONS_EVIDENCE": 4,
+            "MISSING_TARGET_REVISION_SERIES": 4
+          },
+          "treatment_rule": "IDENTICAL_MECHANICAL_RULE_NO_MANUAL_PRIORITY"
+        },
+        {
+          "ticker": "NVDA",
+          "event_count": 3,
+          "ready_event_count": 0,
+          "trigger_match_count": 0,
+          "blocker_counts": {
+            "MISSING_63_SESSION_RECOVERY_PATH": 3,
+            "MISSING_FIRST_POST_REPORT_PRICE": 3,
+            "MISSING_NORMALIZED_OPTIONS_EVIDENCE": 3,
+            "MISSING_TARGET_REVISION_SERIES": 3
+          },
+          "treatment_rule": "IDENTICAL_MECHANICAL_RULE_NO_MANUAL_PRIORITY"
+        },
+        {
+          "ticker": "OKTA",
+          "event_count": 3,
+          "ready_event_count": 0,
+          "trigger_match_count": 0,
+          "blocker_counts": {
+            "MISSING_63_SESSION_RECOVERY_PATH": 3,
+            "MISSING_FIRST_POST_REPORT_PRICE": 3,
+            "MISSING_NORMALIZED_OPTIONS_EVIDENCE": 3,
+            "MISSING_TARGET_REVISION_SERIES": 3
+          },
+          "treatment_rule": "IDENTICAL_MECHANICAL_RULE_NO_MANUAL_PRIORITY"
+        }
+      ]
     },
     "ILE": {
       "status": "EXECUTED_STATUS_ONLY",
