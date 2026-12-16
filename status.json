@@ -1,10 +1,10 @@
 {
-  "analysis_id": "93e57fb5c2e5dbed6228",
-  "generated_utc": "2026-12-16T10:35:26.629691+00:00",
-  "ica_daily_data_utc": "2026-12-01T21:00:00+00:00",
-  "ica_freshness": "STALE",
+  "analysis_id": "07bf22abc17535e90b7c",
+  "generated_utc": "2026-12-16T10:40:18.023543+00:00",
+  "ica_daily_data_utc": "2026-12-15T21:00:00+00:00",
+  "ica_freshness": "RECENT_ARCHIVE",
   "mfi_latest_market_bar_utc": "2026-12-16T01:00:00+00:00",
-  "mfi_latest_capture_utc": "2026-12-16T10:35:04.954263+00:00",
+  "mfi_latest_capture_utc": "2026-12-16T10:40:17.309764+00:00",
   "mfi_authority": "SHADOW",
   "production": "NO_GO",
   "validated_opportunities": 0
