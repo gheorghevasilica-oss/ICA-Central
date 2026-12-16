@@ -1,8 +1,8 @@
 {
-  "schema_version": 1,
-  "analysis_id": "4c78fff42f8d398dde3c",
-  "previous_analysis_id": "07bf22abc17535e90b7c",
-  "generated_utc": "2026-12-16T10:41:57.513932+00:00",
+  "schema_version": 2,
+  "analysis_id": "e5c186c59089a2305afd",
+  "previous_analysis_id": "8c7a9af26e5c13ff3c5b",
+  "generated_utc": "2026-12-16T11:29:27.627656+00:00",
   "data_as_of_utc": "2026-12-15T21:00:00+00:00",
   "market_session": "PREMARKET",
   "coverage": {
@@ -107,24 +107,526 @@
       "2027-01-12",
       "2027-01-13",
       "2027-01-14",
-      "2027-01-15"
+      "2027-01-15",
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-02-01"
     ],
-    "early_close": {
-      "2026-12-24": "18:00Z"
-    },
     "confirmed": [
       {
         "symbol": "MU",
         "date": "2026-12-17",
         "call_utc": "22:30Z",
-        "source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+        "source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+        "sessions_to_event": 1,
+        "stage": "POST_DECISION_WINDOW",
+        "verdict": "WAIT",
+        "validation": "INCOMPLETE",
+        "reevaluate_if": "Verified event history, issuer risk review and economic validation are available."
       }
     ],
-    "other_dates": "UNVERIFIED",
-    "verified_utc": "2026-12-16T10:35:34.789091+00:00",
+    "early_close": {
+      "2026-12-24": "18:00Z"
+    },
+    "coverage": "PARTIAL",
     "exchange_calendar": "https://www.nyse.com/trade/hours-calendars",
-    "coverage": "PARTIAL_MANUALLY_VERIFIED"
+    "limits": "Manually verified issuer notices. Universe-wide earnings coverage unavailable."
   },
   "qualified_opportunities": [],
-  "external_access": "NOT_DEPLOYED"
+  "research_candidates": [],
+  "rejected_candidates": [],
+  "invalidated_opportunities": [],
+  "risk_events": [],
+  "market_regime": {
+    "status": "UNDETERMINED"
+  },
+  "capital_flow": {
+    "status": "UNKNOWN",
+    "reason": "Confirmed fund-flow data unavailable."
+  },
+  "operational_status": {
+    "production": "NO_GO",
+    "coverage": "PARTIAL"
+  },
+  "publication_status": {
+    "status": "VERIFY_DEPLOYMENT_EXTERNALLY",
+    "verification_url": "https://api.github.com/repos/gheorghevasilica-oss/ICA-Central/actions/runs"
+  },
+  "missing_data": [
+    "Verified original-engine evidence",
+    "Point-in-time validation",
+    "Confirmed capital flows"
+  ],
+  "ica_engine_results": {
+    "SRE": {
+      "status": "BLOCKED",
+      "authority": "NONE",
+      "reason": "Versioned comparison state and refresh evidence are absent from Central."
+    },
+    "PED": {
+      "status": "BLOCKED",
+      "authority": "NONE",
+      "reason": "The authoritative historical bridge and forward-lock evidence are unavailable."
+    },
+    "PRR": {
+      "status": "BLOCKED",
+      "authority": "NONE",
+      "reason": "The evidence database contract for event, price and target history is not migrated."
+    },
+    "ILE": {
+      "status": "EXECUTED_STATUS_ONLY",
+      "authority": "NONE",
+      "reason": "Lifecycle evidence and anchor histories are incomplete.",
+      "code_sha256": "d12151e9fdbf75d0d182da3091426d92a1ec0bc4293366406a75016251d8cc81",
+      "lifecycle": "DEVELOPMENT",
+      "evidence_facts": 0
+    },
+    "ERE": {
+      "status": "BLOCKED",
+      "authority": "NONE",
+      "reason": "An authoritative executable engine and policy have not been identified."
+    },
+    "DDR": {
+      "status": "EXECUTED_EVIDENCE_INCOMPLETE",
+      "authority": "RESEARCH_ONLY",
+      "code_sha256": "4659a5f28c4ec4723fc403ac7b4f206e32a3bfc79e53288acabc0f039fc3d055",
+      "reference_sessions": 252,
+      "buckets": {
+        "-30": "LE_30",
+        "-40": "LE_40",
+        "-50": "LE_50",
+        "-60": "LE_60"
+      },
+      "results": [
+        {
+          "symbol": "ALAB",
+          "observation_utc": "2026-12-01T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-02T17:43:01.979351+00:00",
+          "complete_reference_window": true,
+          "bucket": "LE_50",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE"
+          ]
+        },
+        {
+          "symbol": "AMD",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:34:43.164141+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "ANET",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:35:48.555941+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "AVGO",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:35:04.954263+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "CEG",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:33:16.000240+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "COHR",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:35:26.869707+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "CRDO",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:33:59.521381+00:00",
+          "complete_reference_window": true,
+          "bucket": "LE_60",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE"
+          ]
+        },
+        {
+          "symbol": "DELL",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:36:10.273810+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "DIA",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:39:55.576906+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "IWM",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:40:17.309764+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "MKSI",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:38:06.694391+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "MRVL",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:34:21.355467+00:00",
+          "complete_reference_window": true,
+          "bucket": "LE_50",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE"
+          ]
+        },
+        {
+          "symbol": "MU",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:36:41.484076+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "NRG",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:32:32.757927+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "NVDA",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:33:37.810501+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "QQQ",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:38:28.515942+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "SMH",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:39:12.086959+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "SOXX",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:39:33.865693+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "SPCE",
+          "observation_utc": "2026-12-01T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-02T16:54:30.955943+00:00",
+          "complete_reference_window": true,
+          "bucket": "LE_60",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE"
+          ]
+        },
+        {
+          "symbol": "SPY",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:38:50.336053+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "TLN",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:32:54.323734+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        },
+        {
+          "symbol": "VST",
+          "observation_utc": "2026-12-15T21:00:00+00:00",
+          "last_price_capture_utc": "2026-12-16T10:32:11.108753+00:00",
+          "complete_reference_window": false,
+          "bucket": "EVIDENCE_INCOMPLETE",
+          "state": "EVIDENCE_INCOMPLETE",
+          "missing": [
+            "POINT_IN_TIME_FUNDAMENTAL_INTEGRITY",
+            "CAPITULATION_EVIDENCE",
+            "COMPLETE_REFERENCE_WINDOW"
+          ]
+        }
+      ]
+    },
+    "RCCC": {
+      "status": "BLOCKED_FORECAST",
+      "authority": "NONE",
+      "target_code_version": "0.4.0",
+      "code_sha256": "c8bf9781e06a72fe0523655f7fe8eec57aee2ca777665d8ee89e1a2234bf0d5a",
+      "reason": "Realized-target implementation located. Original forecasting and lifecycle state are not integrated."
+    }
+  },
+  "mfi_component_results": {
+    "C1": {
+      "status": "BLOCKED",
+      "authority": "SHADOW",
+      "reason": "Required data unavailable."
+    },
+    "C2": {
+      "status": "EXECUTED_SECTOR_SCAN",
+      "authority": "SHADOW",
+      "sector_scan": {
+        "code_sha256": "87e76a2b6f4b78c3727777c1d71ce1915549275490d2d6018eeb61dedba9f842",
+        "windows": 1051,
+        "sessions": 15,
+        "last_session": "2026-12-15"
+      },
+      "validation": "UNVALIDATED"
+    },
+    "C3": {
+      "status": "EXECUTED",
+      "authority": "SHADOW",
+      "code_sha256": "0c26692ab586b7fd6d1353e0371d7872f6c94122d73a13ee223b4507bafd1931",
+      "validation": "UNVALIDATED",
+      "results": [
+        {
+          "symbol": "CRDO",
+          "score": 0,
+          "observation_utc": "2026-12-15T21:00:00Z",
+          "capture_utc": "2026-12-16T10:34:21.355467Z"
+        },
+        {
+          "symbol": "MRVL",
+          "score": 0,
+          "observation_utc": "2026-12-15T21:00:00Z",
+          "capture_utc": "2026-12-16T10:34:21.355467Z"
+        }
+      ]
+    },
+    "C4": {
+      "status": "BLOCKED",
+      "authority": "SHADOW",
+      "reason": "Required data unavailable."
+    },
+    "C5": {
+      "status": "RESEARCH_ONLY",
+      "authority": "RESEARCH_ONLY",
+      "eligible_responses": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "available_events": 6
+    }
+  },
+  "sector_rotation": {
+    "classification": "RELATIVE_STRENGTH",
+    "as_of_session": "2026-12-15",
+    "comparisons": [
+      {
+        "symbol": "QQQ",
+        "relative_to": "SPY",
+        "fraction_by_session": {
+          "1": 0.004173631494978403,
+          "3": 0.011594472230574748,
+          "5": 0.013621053142136241,
+          "10": 0.0033257194355870157,
+          "20": null,
+          "60": null
+        }
+      },
+      {
+        "symbol": "IWM",
+        "relative_to": "SPY",
+        "fraction_by_session": {
+          "1": -0.0039042923527513596,
+          "3": -0.007646307875243785,
+          "5": -0.0020285567761347822,
+          "10": -0.0003970280473206689,
+          "20": null,
+          "60": null
+        }
+      },
+      {
+        "symbol": "DIA",
+        "relative_to": "SPY",
+        "fraction_by_session": {
+          "1": -0.003282810992954688,
+          "3": -0.007577888606817296,
+          "5": -0.009545366770617236,
+          "10": 0.006193264933022857,
+          "20": null,
+          "60": null
+        }
+      },
+      {
+        "symbol": "SMH",
+        "relative_to": "SPY",
+        "fraction_by_session": {
+          "1": 0.0003721267991451116,
+          "3": 0.010961010788410164,
+          "5": 0.017899841800009586,
+          "10": -0.05495315820995628,
+          "20": null,
+          "60": null
+        }
+      },
+      {
+        "symbol": "SOXX",
+        "relative_to": "SPY",
+        "fraction_by_session": {
+          "1": 0.005960139514401885,
+          "3": 0.018519507435738936,
+          "5": 0.029919635068654915,
+          "10": -0.04531291540728544,
+          "20": null,
+          "60": null
+        }
+      }
+    ]
+  },
+  "catalyst_calendar": [
+    {
+      "symbol": "MU",
+      "date": "2026-12-17",
+      "call_utc": "22:30Z",
+      "source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+      "sessions_to_event": 1,
+      "stage": "POST_DECISION_WINDOW",
+      "verdict": "WAIT",
+      "validation": "INCOMPLETE",
+      "reevaluate_if": "Verified event history, issuer risk review and economic validation are available."
+    }
+  ]
 }

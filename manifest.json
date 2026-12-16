@@ -1,11 +1,11 @@
 {
-  "analysis_id": "4c78fff42f8d398dde3c",
-  "generated_utc": "2026-12-16T10:41:57.513932+00:00",
+  "analysis_id": "e5c186c59089a2305afd",
+  "generated_utc": "2026-12-16T11:29:27.627656+00:00",
   "files": {
-    "combined.json": "54d657d911faf9f4a39091a627e0359512e4547ee29b5d563f0c18384b997584",
-    "latest.md": "c439be474d5437b4bcfb0514da610a92406b6c36664dc06d79112f1b86c0dad5",
-    "index.html": "074c1e9253edc806ad7ae24976119fa71f880a7c94b3d92ca6aca01fff95e1b4",
-    "status.json": "4342647c466155e93444f488691e0fb9b36b7b87f224e2cdec2e5364e1401941"
+    "combined.json": "e4c33886f72d9e79374aee184d65d3a5da1fca349106e1a9adc7f41be46ea946",
+    "latest.md": "c1308c715aa8ac93fe18fd06dc98d82c679ad2116fb02c1f4a746a7114f16ccd",
+    "index.html": "6ebeaf2f1c26b37f364eff84ac44a27a416d6eb14084da160b430fbd16b8be8e",
+    "status.json": "551adbbb6d06b24a2ce2d72b074eb097d8a079ff7fa16e192ca2a02c0ea4676b"
   },
-  "external_access": "NOT_DEPLOYED"
+  "external_access": "VERIFY_DEPLOYMENT_EXTERNALLY"
 }

@@ -1,11 +1,11 @@
 # ICA + MFI Central
 
-Analiză: 4c78fff42f8d398dde3c
+Analiză: e5c186c59089a2305afd
 
-Generată UTC: 2026-12-16T10:41:57.513932+00:00
+Generată UTC: 2026-12-16T11:29:27.627656+00:00
 
 Ultima bară UTC: 2026-12-15T21:00:00+00:00 · RECENT_ARCHIVE
 
 Piață: NEDETERMINAT. Acoperire: 40 instrumente.
 
-ICA Unified experimental. Motoare legacy blocate pentru activare centrală. MFI în SHADOW. Nu există oportunități validate. Validarea economică este blocată.
+ICA Central experimental. Rezultatele și blocajele individuale sunt în combined.json. MFI în SHADOW. Nu există oportunități validate. Validarea economică este blocată.
