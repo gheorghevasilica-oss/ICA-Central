@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "analysis_id": "00f350d4bf60c33d1867",
+  "previous_analysis_id": "ca4a6ac77fe315111a07",
+  "generated_utc": "2026-12-08T21:00:17.145276+00:00",
+  "data_as_of_utc": "2026-12-01T21:00:00+00:00",
+  "market_session": "POSTMARKET",
+  "coverage": {
+    "instruments": 27,
+    "priced_instruments": 4,
+    "daily_bars": 1999
+  },
+  "freshness": "STALE",
+  "market_verdict": "NEDETERMINAT",
+  "validation_status": "BLOCKED",
+  "ica": {
+    "unified_status": "EXPERIMENTAL",
+    "legacy_status": "BLOCKED",
+    "directions_available": 2
+  },
+  "mfi": {
+    "authority": "SHADOW",
+    "c5_status": "RESEARCH_ONLY"
+  },
+  "qualified_opportunities": [],
+  "external_access": "NOT_DEPLOYED"
+}
