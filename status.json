@@ -1,0 +1,11 @@
+{
+  "analysis_id": "93e57fb5c2e5dbed6228",
+  "generated_utc": "2026-12-16T10:35:26.629691+00:00",
+  "ica_daily_data_utc": "2026-12-01T21:00:00+00:00",
+  "ica_freshness": "STALE",
+  "mfi_latest_market_bar_utc": "2026-12-16T01:00:00+00:00",
+  "mfi_latest_capture_utc": "2026-12-16T10:35:04.954263+00:00",
+  "mfi_authority": "SHADOW",
+  "production": "NO_GO",
+  "validated_opportunities": 0
+}
