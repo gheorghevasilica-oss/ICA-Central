@@ -17,16 +17,16 @@
       "watchdog_minutes": 5,
       "requires": "Windows awake and user signed in"
     },
-    "slot": "2026-12-17-1200",
+    "slot": "2026-12-17-1500",
     "trigger": "WINDOWS_SCHEDULER",
     "mode": "REUSE",
     "changed_inputs": [],
-    "previous_analysis_id": "b859539bc84d70b58432",
-    "previous_verified_publication_utc": "2026-12-17T09:03:20+00:00",
-    "previous_verified_id": "b859539bc84d70b58432",
+    "previous_analysis_id": "552fa1a408e97ede0f5e",
+    "previous_verified_publication_utc": "2026-12-17T11:00:37+00:00",
+    "previous_verified_id": "552fa1a408e97ede0f5e",
     "market_calculation_utc": "2026-12-17T09:01:16.045526+00:00",
     "calendar_calculation_utc": "2026-12-17T09:01:16.045526+00:00",
-    "evaluation_utc": "2026-12-17T11:00:15.555670+00:00",
+    "evaluation_utc": "2026-12-17T14:00:16.457226+00:00",
     "market_observation_utc": "2026-12-16T21:00:00+00:00",
     "expected_session": "2026-12-16",
     "news": {
@@ -41,7 +41,7 @@
         "CEG",
         "NRG"
       ],
-      "captured_utc": "2026-12-17T11:00:08.204605+00:00",
+      "captured_utc": "2026-12-17T14:00:08.957450+00:00",
       "events": [
         {
           "symbol": "MRVL",
@@ -53,7 +53,7 @@
       ],
       "classification": "METADATA_ONLY_UNREVIEWED",
       "coverage": "PARTIAL",
-      "calendar_last_attempt_utc": "2026-12-17T11:00:01.490122+00:00"
+      "calendar_last_attempt_utc": "2026-12-17T14:00:01.846984+00:00"
     },
     "issues": [],
     "live": false,
@@ -131,7 +131,7 @@
       "C5": {
         "calculated_utc": "2026-12-17T09:01:16.045526+00:00",
         "status": "RESEARCH_ONLY",
-        "capture_utc": "2026-12-17T11:00:08.204605+00:00",
+        "capture_utc": "2026-12-17T14:00:08.957450+00:00",
         "latest_metadata_utc": "2026-12-10T21:06:54+00:00"
       }
     },
@@ -142,8 +142,8 @@
     "scheduled_task": "ICA-Central-Research-Daily",
     "case_DDR_CRDO": "Original observation 2026-12-15, computed 2026-12-16, ID 4a3bec6d67326c9c4216: LE_60, REVERSAL_CONFIRMING proxy, EVIDENCE_INCOMPLETE. No validated entry."
   },
-  "analysis_id": "552fa1a408e97ede0f5e",
-  "generated_utc": "2026-12-17T11:00:08.212796+00:00",
+  "analysis_id": "22dcdb8a6e877c5abab0",
+  "generated_utc": "2026-12-17T14:00:08.970342+00:00",
   "ica_daily_data_utc": "2026-12-16T21:00:00+00:00",
   "ica_freshness": "COMPLETED_SESSION_ONLY",
   "mfi_latest_market_bar_utc": "2026-12-17T01:00:00+00:00",
