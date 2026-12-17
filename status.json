@@ -17,16 +17,16 @@
       "watchdog_minutes": 5,
       "requires": "Windows awake and user signed in"
     },
-    "slot": "2026-12-17-retry-1",
+    "slot": "2026-12-17-retry-2",
     "trigger": "WINDOWS_SCHEDULER",
     "mode": "REUSE",
     "changed_inputs": [],
-    "previous_analysis_id": "a2d1ac6e73aeab162a49",
-    "previous_verified_publication_utc": "2026-12-17T21:20:51+00:00",
-    "previous_verified_id": "a2d1ac6e73aeab162a49",
+    "previous_analysis_id": "d31b64235a8578d3535f",
+    "previous_verified_publication_utc": "2026-12-17T21:51:03+00:00",
+    "previous_verified_id": "d31b64235a8578d3535f",
     "market_calculation_utc": "2026-12-17T09:01:16.045526+00:00",
     "calendar_calculation_utc": "2026-12-17T21:20:25.393798+00:00",
-    "evaluation_utc": "2026-12-17T21:50:21.601524+00:00",
+    "evaluation_utc": "2026-12-17T22:00:21.150919+00:00",
     "market_observation_utc": "2026-12-16T21:00:00+00:00",
     "expected_session": "2026-12-17",
     "news": {
@@ -41,7 +41,7 @@
         "CEG",
         "NRG"
       ],
-      "captured_utc": "2026-12-17T21:50:21.414144+00:00",
+      "captured_utc": "2026-12-17T22:00:20.975019+00:00",
       "events": [
         {
           "symbol": "MU",
@@ -134,7 +134,7 @@
       "C5": {
         "calculated_utc": "2026-12-17T09:01:16.045526+00:00",
         "status": "RESEARCH_ONLY",
-        "capture_utc": "2026-12-17T21:50:21.414144+00:00",
+        "capture_utc": "2026-12-17T22:00:20.975019+00:00",
         "latest_metadata_utc": "2026-12-17T21:02:00+00:00"
       }
     },
@@ -145,8 +145,8 @@
     "scheduled_task": "ICA-Central-Research-Daily",
     "case_DDR_CRDO": "Original observation 2026-12-15, computed 2026-12-16, ID 4a3bec6d67326c9c4216: LE_60, REVERSAL_CONFIRMING proxy, EVIDENCE_INCOMPLETE. No validated entry."
   },
-  "analysis_id": "d31b64235a8578d3535f",
-  "generated_utc": "2026-12-17T21:50:21.420330+00:00",
+  "analysis_id": "c97554c4dc9a9f4394c7",
+  "generated_utc": "2026-12-17T22:00:20.975612+00:00",
   "ica_daily_data_utc": "2026-12-16T21:00:00+00:00",
   "ica_freshness": "STALE",
   "mfi_latest_market_bar_utc": "2026-12-17T01:00:00+00:00",
