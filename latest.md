@@ -1,8 +1,8 @@
 # ICA + MFI Central
 
-Analiză: f521a6f187562b1c17d7
+Analiză: 5c6be8ee9002009fce14
 
-Generată UTC: 2026-12-18T21:20:22.539062+00:00
+Generată UTC: 2026-12-18T21:50:22.203609+00:00
 
 Ultima bară UTC: 2026-12-17T21:00:00+00:00 · STALE
 
