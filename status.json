@@ -16,18 +16,16 @@
       "watchdog_minutes": 5,
       "requires": "Windows awake and user signed in"
     },
-    "slot": "2026-12-19-1800",
+    "slot": "2026-12-19-2100",
     "trigger": "WINDOWS_SCHEDULER",
-    "mode": "SELECTIVE_REFRESH",
-    "changed_inputs": [
-      "calendar"
-    ],
-    "previous_analysis_id": "58908a7165727e6887ec",
-    "previous_verified_publication_utc": "2026-12-19T14:00:51+00:00",
-    "previous_verified_id": "58908a7165727e6887ec",
+    "mode": "REUSE",
+    "changed_inputs": [],
+    "previous_analysis_id": "6bc8b434b9e3e2e5fb32",
+    "previous_verified_publication_utc": "2026-12-19T17:00:41+00:00",
+    "previous_verified_id": "6bc8b434b9e3e2e5fb32",
     "market_calculation_utc": "2026-12-19T07:09:36.517067+00:00",
     "calendar_calculation_utc": "2026-12-19T17:00:12.879391+00:00",
-    "evaluation_utc": "2026-12-19T17:00:12.879391+00:00",
+    "evaluation_utc": "2026-12-19T20:00:08.079514+00:00",
     "market_observation_utc": "2026-12-18T21:00:00+00:00",
     "expected_session": "2026-12-18",
     "news": {
@@ -42,7 +40,7 @@
         "CEG",
         "NRG"
       ],
-      "captured_utc": "2026-12-19T17:00:09.214405+00:00",
+      "captured_utc": "2026-12-19T20:00:07.811607+00:00",
       "events": [
         {
           "symbol": "MU",
@@ -61,7 +59,7 @@
       ],
       "classification": "METADATA_ONLY_UNREVIEWED",
       "coverage": "PARTIAL",
-      "calendar_last_attempt_utc": "2026-12-19T17:00:02.119274+00:00"
+      "calendar_last_attempt_utc": "2026-12-19T20:00:01.420296+00:00"
     },
     "issues": [],
     "live": false,
@@ -139,7 +137,7 @@
       "C5": {
         "calculated_utc": "2026-12-19T07:09:36.517067+00:00",
         "status": "RESEARCH_ONLY",
-        "capture_utc": "2026-12-19T17:00:09.214405+00:00",
+        "capture_utc": "2026-12-19T20:00:07.811607+00:00",
         "latest_metadata_utc": "2026-12-18T00:07:14+00:00"
       }
     },
@@ -150,8 +148,8 @@
     "scheduled_task": "ICA-Central-Research-Daily",
     "case_DDR_CRDO": "Original observation 2026-12-15, computed 2026-12-16, ID 4a3bec6d67326c9c4216: LE_60, REVERSAL_CONFIRMING proxy, EVIDENCE_INCOMPLETE. No validated entry."
   },
-  "analysis_id": "6bc8b434b9e3e2e5fb32",
-  "generated_utc": "2026-12-19T17:00:09.223375+00:00",
+  "analysis_id": "0e15561c6a0e8846d4d8",
+  "generated_utc": "2026-12-19T20:00:07.820759+00:00",
   "ica_daily_data_utc": "2026-12-18T21:00:00+00:00",
   "ica_freshness": "COMPLETED_SESSION_ONLY",
   "mfi_latest_market_bar_utc": "2026-12-19T01:00:00+00:00",
