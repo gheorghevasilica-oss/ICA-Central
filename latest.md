@@ -1,8 +1,8 @@
 # ICA + MFI Central
 
-Analiză: 7a6f5854c1c7aa2ee17c
+Analiză: 7e04adda3450381dc0f4
 
-Generată UTC: 2026-12-20T11:00:08.513116+00:00
+Generată UTC: 2026-12-20T14:00:08.667664+00:00
 
 Ultima bară UTC: 2026-12-18T21:00:00+00:00 · COMPLETED_SESSION_ONLY
 
@@ -10,7 +10,7 @@ Piață: NEDETERMINAT. Acoperire: 525 instrumente.
 
 ICA Central experimental. Rezultatele și blocajele individuale sunt în combined.json. MFI în SHADOW. Nu există oportunități validate. Validarea economică este blocată.
 
-Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00. Mod SELECTIVE_REFRESH.
+Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00. Mod REUSE.
 SchimbÄƒri faÈ›Äƒ de analiza precedentÄƒ Â· new_opportunities 0, lost_opportunities 0, improvements 0, deteriorations 0, verdict_changes 0, calendar_changes 0, new_events 0, new_disclosures 0
 
 PRE-EARNINGS · 30 sesiuni viitoare · {'confirmed': 11, 'estimated': 187, 'issuers': 197, 'by_status': {'CONFIRMED': 11, 'ESTIMATED': 161, 'HISTORICAL_ESTIMATE': 26, 'PROJECTED': 0}, 'today_excluded': 0}
