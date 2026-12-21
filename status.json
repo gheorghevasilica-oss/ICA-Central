@@ -17,20 +17,18 @@
       "watchdog_minutes": 5,
       "requires": "Windows awake and user signed in"
     },
-    "slot": "2026-12-21-0800",
+    "slot": "2026-12-21-1200",
     "trigger": "WINDOWS_SCHEDULER",
-    "mode": "MARKET_REFRESH",
+    "mode": "SELECTIVE_REFRESH",
     "changed_inputs": [
-      "prices",
-      "calendar",
-      "date"
+      "calendar"
     ],
-    "previous_analysis_id": "a36a1e265e235ff49966",
-    "previous_verified_publication_utc": "2026-12-20T20:00:37+00:00",
-    "previous_verified_id": "a36a1e265e235ff49966",
+    "previous_analysis_id": "75c9c994cf21ee7f0889",
+    "previous_verified_publication_utc": "2026-12-21T07:05:03+00:00",
+    "previous_verified_id": "75c9c994cf21ee7f0889",
     "market_calculation_utc": "2026-12-21T07:04:19.447744+00:00",
-    "calendar_calculation_utc": "2026-12-21T07:04:19.447744+00:00",
-    "evaluation_utc": "2026-12-21T07:04:19.447744+00:00",
+    "calendar_calculation_utc": "2026-12-21T11:00:28.574756+00:00",
+    "evaluation_utc": "2026-12-21T11:00:28.574756+00:00",
     "market_observation_utc": "2026-12-18T21:00:00+00:00",
     "expected_session": "2026-12-18",
     "news": {
@@ -45,7 +43,7 @@
         "CEG",
         "NRG"
       ],
-      "captured_utc": "2026-12-21T07:03:18.230984+00:00",
+      "captured_utc": "2026-12-21T11:00:09.106457+00:00",
       "events": [
         {
           "symbol": "MU",
@@ -64,7 +62,7 @@
       ],
       "classification": "METADATA_ONLY_UNREVIEWED",
       "coverage": "PARTIAL",
-      "calendar_last_attempt_utc": "2026-12-21T07:00:01.577167+00:00"
+      "calendar_last_attempt_utc": "2026-12-21T11:00:02.113317+00:00"
     },
     "issues": [],
     "live": false,
@@ -78,7 +76,7 @@
     ],
     "engine_clocks": {
       "SRE": {
-        "calculated_utc": "2026-12-21T07:04:19.447744+00:00",
+        "calculated_utc": "2026-12-21T11:00:28.574756+00:00",
         "captured_utc": null,
         "observation_session": null,
         "status": "BLOCKED"
@@ -142,7 +140,7 @@
       "C5": {
         "calculated_utc": "2026-12-21T07:04:19.447744+00:00",
         "status": "RESEARCH_ONLY",
-        "capture_utc": "2026-12-21T07:03:18.230984+00:00",
+        "capture_utc": "2026-12-21T11:00:09.106457+00:00",
         "latest_metadata_utc": "2026-12-18T00:07:14+00:00"
       }
     },
@@ -153,8 +151,8 @@
     "scheduled_task": "ICA-Central-Research-Daily",
     "case_DDR_CRDO": "Original observation 2026-12-15, computed 2026-12-16, ID 4a3bec6d67326c9c4216: LE_60, REVERSAL_CONFIRMING proxy, EVIDENCE_INCOMPLETE. No validated entry."
   },
-  "analysis_id": "75c9c994cf21ee7f0889",
-  "generated_utc": "2026-12-21T07:04:02.643451+00:00",
+  "analysis_id": "646c092cac289e5ebd96",
+  "generated_utc": "2026-12-21T11:00:09.115674+00:00",
   "ica_daily_data_utc": "2026-12-18T21:00:00+00:00",
   "ica_freshness": "COMPLETED_SESSION_ONLY",
   "mfi_latest_market_bar_utc": "2026-12-19T01:00:00+00:00",
