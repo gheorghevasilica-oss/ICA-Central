@@ -1,10 +1,10 @@
 # ICA + MFI Central
 
-Analiză: cdbb8ab8d4826185b514
+Analiză: 3fdf55c459e4823c969e
 
-Generată UTC: 2026-12-23T14:00:08.636125+00:00
+Generată UTC: 2026-12-23T21:20:22.229527+00:00
 
-Ultima bară UTC: 2026-12-22T21:00:00+00:00 · COMPLETED_SESSION_ONLY
+Ultima bară UTC: 2026-12-22T21:00:00+00:00 · STALE
 
 Piață: NEDETERMINAT. Acoperire: 525 instrumente.
 
