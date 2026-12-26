@@ -1,8 +1,8 @@
 # ICA + MFI Central
 
-Analiză: a751fc10a72dab125ed9
+Analiză: a8b8c6ea802326704641
 
-Generată UTC: 2026-12-25T11:00:09.165071+00:00
+Generată UTC: 2026-12-26T07:04:19.116891+00:00
 
 Ultima bară UTC: 2026-12-24T18:00:00+00:00 · COMPLETED_SESSION_ONLY
 
@@ -10,10 +10,10 @@ Piață: NEDETERMINAT. Acoperire: 526 instrumente.
 
 ICA Central experimental. Rezultatele și blocajele individuale sunt în combined.json. MFI în SHADOW. Nu există oportunități validate. Validarea economică este blocată.
 
-Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00. Mod SELECTIVE_REFRESH.
-SchimbÄƒri faÈ›Äƒ de analiza precedentÄƒ Â· new_opportunities 0, lost_opportunities 0, improvements 0, deteriorations 0, verdict_changes 0, calendar_changes 0, new_events 0, new_disclosures 0
+Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00. Mod RECALCULATED_WITHOUT_NEW_SESSION.
+SchimbÄƒri faÈ›Äƒ de analiza precedentÄƒ Â· new_opportunities 0, lost_opportunities 0, improvements 0, deteriorations 0, verdict_changes 6, calendar_changes 19, new_events 8, new_disclosures 0
 
-PRE-EARNINGS · 30 sesiuni viitoare · {'confirmed': 10, 'estimated': 286, 'issuers': 295, 'by_status': {'CONFIRMED': 10, 'ESTIMATED': 268, 'HISTORICAL_ESTIMATE': 18, 'PROJECTED': 0}, 'today_excluded': 0}
+PRE-EARNINGS · 30 sesiuni viitoare · {'confirmed': 10, 'estimated': 285, 'issuers': 293, 'by_status': {'CONFIRMED': 10, 'ESTIMATED': 268, 'HISTORICAL_ESTIMATE': 17, 'PROJECTED': 0}, 'today_excluded': 0}
 Detalii, acoperire și riscuri în combined.json. NO-GO.
 
 Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curentă D-0. 69 emitenți cu screening de preț în D-22…D-18. Analize complete 0.
@@ -21,7 +21,7 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | Simbol | Data | Statut | Sesiuni | Etapă | Verdict de cercetare |
 |---|---|---|---|---|---|
 | APLD | 2027-01-06 | ESTIMATED | 7 | ACTIVE_MONITOR | REJECT |
-| CAG | 2027-01-06 | ESTIMATED | 7 | ACTIVE_MONITOR | WAIT |
+| CAG | 2027-01-06 | ESTIMATED | 7 | ACTIVE_MONITOR | REJECT |
 | STZ | 2027-01-06 | ESTIMATED | 7 | ACTIVE_MONITOR | REJECT |
 | BMNR | 2027-01-12 | ESTIMATED | 11 | CONDITIONAL_MONITOR | REJECT |
 | DAL | 2027-01-12 | ESTIMATED | 11 | CONDITIONAL_MONITOR | WAIT |
@@ -107,7 +107,6 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | URI | 2027-01-27 | ESTIMATED | 21 | SCREEN | WAIT |
 | WM | 2027-01-27 | ESTIMATED | 21 | SCREEN | WAIT |
 | ABT | 2027-01-28 | ESTIMATED | 22 | SCREEN | WAIT |
-| AXTI | 2027-01-28 | HISTORICAL_ESTIMATE | 22 | SCREEN | WAIT |
 | COF | 2027-01-28 | ESTIMATED | 22 | SCREEN | WAIT |
 | CSX | 2027-01-28 | ESTIMATED | 22 | SCREEN | WAIT |
 | FCX | 2027-01-28 | ESTIMATED | 22 | SCREEN | WAIT |
@@ -122,6 +121,7 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | PG | 2027-01-28 | ESTIMATED | 22 | SCREEN | WAIT |
 | PHM | 2027-01-28 | ESTIMATED | 22 | SCREEN | WAIT |
 | RKT | 2027-01-28 | HISTORICAL_ESTIMATE | 22 | SCREEN | WAIT |
+| STRC | 2027-01-28 | HISTORICAL_ESTIMATE | 22 | SCREEN | WAIT |
 | TMUS | 2027-01-28 | ESTIMATED | 22 | SCREEN | WAIT |
 | VLO | 2027-01-28 | ESTIMATED | 22 | SCREEN | WAIT |
 | AON | 2027-01-29 | ESTIMATED | 23 | EARLY | WAIT |
@@ -280,7 +280,6 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | BIIB | 2027-02-05 | ESTIMATED | 28 | EARLY | WAIT |
 | CBOE | 2027-02-05 | ESTIMATED | 28 | EARLY | WAIT |
 | CNC | 2027-02-05 | ESTIMATED | 28 | EARLY | WAIT |
-| GH | 2027-02-05 | HISTORICAL_ESTIMATE | 28 | EARLY | WAIT |
 | GRDN | 2027-02-05 | HISTORICAL_ESTIMATE | 28 | EARLY | WAIT |
 | NVT | 2027-02-05 | ESTIMATED | 28 | EARLY | WAIT |
 | PM | 2027-02-05 | ESTIMATED | 28 | EARLY | WAIT |
