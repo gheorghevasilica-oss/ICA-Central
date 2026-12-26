@@ -1,8 +1,8 @@
 # ICA + MFI Central
 
-Analiză: a8b8c6ea802326704641
+Analiză: 6bee028f2a068b8946f3
 
-Generată UTC: 2026-12-26T07:04:19.116891+00:00
+Generată UTC: 2026-12-26T11:00:08.477186+00:00
 
 Ultima bară UTC: 2026-12-24T18:00:00+00:00 · COMPLETED_SESSION_ONLY
 
@@ -10,10 +10,10 @@ Piață: NEDETERMINAT. Acoperire: 526 instrumente.
 
 ICA Central experimental. Rezultatele și blocajele individuale sunt în combined.json. MFI în SHADOW. Nu există oportunități validate. Validarea economică este blocată.
 
-Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00. Mod RECALCULATED_WITHOUT_NEW_SESSION.
-SchimbÄƒri faÈ›Äƒ de analiza precedentÄƒ Â· new_opportunities 0, lost_opportunities 0, improvements 0, deteriorations 0, verdict_changes 6, calendar_changes 19, new_events 8, new_disclosures 0
+Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00. Mod SELECTIVE_REFRESH.
+SchimbÄƒri faÈ›Äƒ de analiza precedentÄƒ Â· new_opportunities 0, lost_opportunities 0, improvements 0, deteriorations 0, verdict_changes 0, calendar_changes 1, new_events 1, new_disclosures 0
 
-PRE-EARNINGS · 30 sesiuni viitoare · {'confirmed': 10, 'estimated': 285, 'issuers': 293, 'by_status': {'CONFIRMED': 10, 'ESTIMATED': 268, 'HISTORICAL_ESTIMATE': 17, 'PROJECTED': 0}, 'today_excluded': 0}
+PRE-EARNINGS · 30 sesiuni viitoare · {'confirmed': 10, 'estimated': 284, 'issuers': 292, 'by_status': {'CONFIRMED': 10, 'ESTIMATED': 267, 'HISTORICAL_ESTIMATE': 17, 'PROJECTED': 0}, 'today_excluded': 0}
 Detalii, acoperire și riscuri în combined.json. NO-GO.
 
 Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curentă D-0. 69 emitenți cu screening de preț în D-22…D-18. Analize complete 0.
@@ -201,7 +201,6 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | PSX | 2027-02-03 | ESTIMATED | 26 | EARLY | WAIT |
 | QCOM | 2027-02-03 | ESTIMATED | 26 | EARLY | WAIT |
 | UBER | 2027-02-03 | ESTIMATED | 26 | EARLY | WAIT |
-| VYLR | 2027-02-03 | ESTIMATED | 26 | EARLY | WAIT |
 | YUM | 2027-02-03 | ESTIMATED | 26 | EARLY | WAIT |
 | AAPL | 2027-02-04 | ESTIMATED | 27 | EARLY | WAIT |
 | AFRM | 2027-02-04 | ESTIMATED | 27 | EARLY | WAIT |
