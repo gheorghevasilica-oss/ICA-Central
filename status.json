@@ -1,7 +1,7 @@
 {
   "operations": {
     "schedule": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "timezone": "Europe/Luxembourg",
       "slots": [
         "08:00",
@@ -16,18 +16,20 @@
       "watchdog_minutes": 5,
       "requires": "Windows awake and user signed in"
     },
-    "slot": "2026-12-26-1200",
+    "slot": "2026-12-27-0800",
     "trigger": "WINDOWS_SCHEDULER",
-    "mode": "SELECTIVE_REFRESH",
+    "mode": "RECALCULATED_WITHOUT_NEW_SESSION",
     "changed_inputs": [
-      "calendar"
+      "prices",
+      "calendar",
+      "date"
     ],
-    "previous_analysis_id": "a8b8c6ea802326704641",
-    "previous_verified_publication_utc": "2026-12-26T07:05:08+00:00",
-    "previous_verified_id": "a8b8c6ea802326704641",
-    "market_calculation_utc": "2026-12-26T07:04:39.322587+00:00",
-    "calendar_calculation_utc": "2026-12-26T11:00:28.476609+00:00",
-    "evaluation_utc": "2026-12-26T11:00:28.476609+00:00",
+    "previous_analysis_id": "6bee028f2a068b8946f3",
+    "previous_verified_publication_utc": "2026-12-26T11:01:00+00:00",
+    "previous_verified_id": "6bee028f2a068b8946f3",
+    "market_calculation_utc": "2026-12-27T07:04:43.950528+00:00",
+    "calendar_calculation_utc": "2026-12-27T07:04:43.950528+00:00",
+    "evaluation_utc": "2026-12-27T07:04:43.950528+00:00",
     "market_observation_utc": "2026-12-24T18:00:00+00:00",
     "expected_session": "2026-12-24",
     "news": {
@@ -42,7 +44,7 @@
         "CEG",
         "NRG"
       ],
-      "captured_utc": "2026-12-26T11:00:08.470745+00:00",
+      "captured_utc": "2026-12-27T07:03:34.131500+00:00",
       "events": [
         {
           "symbol": "VST",
@@ -82,7 +84,7 @@
       ],
       "classification": "METADATA_ONLY_UNREVIEWED",
       "coverage": "PARTIAL",
-      "calendar_last_attempt_utc": "2026-12-26T11:00:01.511370+00:00"
+      "calendar_last_attempt_utc": "2026-12-27T07:00:01.372130+00:00"
     },
     "issues": [],
     "live": false,
@@ -96,71 +98,71 @@
     ],
     "engine_clocks": {
       "SRE": {
-        "calculated_utc": "2026-12-26T11:00:28.476609+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "captured_utc": null,
         "observation_session": null,
         "status": "BLOCKED"
       },
       "PED": {
-        "calculated_utc": "2026-12-26T07:04:39.322587+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "captured_utc": "2026-12-16T11:31:05.765046+00:00",
         "observation_session": null,
         "status": "EXECUTED_FORWARD_LOCK_REVIEW"
       },
       "PRR": {
-        "calculated_utc": "2026-12-26T07:04:39.322587+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "captured_utc": "2026-12-16T11:31:05.765046+00:00",
         "observation_session": "2026-12-16",
         "status": "EXECUTED_ARCHIVAL_EVIDENCE"
       },
       "ILE": {
-        "calculated_utc": "2026-12-26T07:04:39.322587+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "captured_utc": null,
         "observation_session": null,
         "status": "PARTIAL_ANCHORS"
       },
       "ERE": {
-        "calculated_utc": "2026-12-26T07:04:39.322587+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "captured_utc": null,
         "observation_session": null,
         "status": "BLOCKED"
       },
       "DDR": {
-        "calculated_utc": "2026-12-26T07:04:39.322587+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "captured_utc": null,
         "observation_session": null,
         "status": "EXECUTED_EVIDENCE_INCOMPLETE"
       },
       "RCCC": {
-        "calculated_utc": "2026-12-26T07:04:39.322587+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "captured_utc": "2026-12-16T11:32:31.890219+00:00",
         "observation_session": "2026-09-01",
         "status": "EXECUTED_ARCHIVAL_REPLAY"
       },
       "C1": {
-        "calculated_utc": "2026-12-26T07:04:39.322587+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "status": "EXECUTED_DAILY_PROXY",
         "timing": "Individual component rows or market_times; null if unavailable"
       },
       "C2": {
-        "calculated_utc": "2026-12-26T07:04:39.322587+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "status": "EXECUTED_SECTOR_SCAN",
         "timing": "Individual component rows or market_times; null if unavailable"
       },
       "C3": {
-        "calculated_utc": "2026-12-26T07:04:39.322587+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "status": "EXECUTED_DAILY_PROXY",
         "timing": "Individual component rows or market_times; null if unavailable"
       },
       "C4": {
-        "calculated_utc": "2026-12-26T07:04:39.322587+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "status": "BLOCKED",
         "timing": "Individual component rows or market_times; null if unavailable"
       },
       "C5": {
-        "calculated_utc": "2026-12-26T07:04:39.322587+00:00",
+        "calculated_utc": "2026-12-27T07:04:43.950528+00:00",
         "status": "RESEARCH_ONLY",
-        "capture_utc": "2026-12-26T11:00:08.470745+00:00",
+        "capture_utc": "2026-12-27T07:03:34.131500+00:00",
         "latest_metadata_utc": "2026-12-23T21:06:31+00:00"
       }
     },
@@ -171,8 +173,8 @@
     "scheduled_task": "ICA-Central-Research-Daily",
     "case_DDR_CRDO": "Original observation 2026-12-15, computed 2026-12-16, ID 4a3bec6d67326c9c4216: LE_60, REVERSAL_CONFIRMING proxy, EVIDENCE_INCOMPLETE. No validated entry."
   },
-  "analysis_id": "6bee028f2a068b8946f3",
-  "generated_utc": "2026-12-26T11:00:08.477186+00:00",
+  "analysis_id": "ae3254a0cd71b58b3ad6",
+  "generated_utc": "2026-12-27T07:04:23.565241+00:00",
   "ica_daily_data_utc": "2026-12-24T18:00:00+00:00",
   "ica_freshness": "COMPLETED_SESSION_ONLY",
   "mfi_latest_market_bar_utc": "2026-12-24T22:00:00+00:00",
@@ -187,9 +189,9 @@
     "screen_due": 69,
     "review_due": 14,
     "full_reviews": 0,
-    "unknown": 25,
+    "unknown": 24,
     "universe": 510,
-    "issuer_history_8plus": 43,
+    "issuer_history_8plus": 47,
     "price_windows_8plus": 4,
     "screen_with_financials": 17,
     "screen_issuers": 69,
