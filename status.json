@@ -1,7 +1,7 @@
 {
   "operations": {
     "schedule": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "timezone": "Europe/Luxembourg",
       "slots": [
         "08:00",
@@ -17,20 +17,22 @@
       "watchdog_minutes": 5,
       "requires": "Windows awake and user signed in"
     },
-    "slot": "2026-12-29-1200",
+    "slot": "2026-12-30-0800",
     "trigger": "WINDOWS_SCHEDULER",
-    "mode": "SELECTIVE_REFRESH",
+    "mode": "MARKET_REFRESH",
     "changed_inputs": [
-      "calendar"
+      "prices",
+      "calendar",
+      "date"
     ],
-    "previous_analysis_id": "5c19082de9ca60749595",
-    "previous_verified_publication_utc": "2026-12-29T07:10:09+00:00",
-    "previous_verified_id": "5c19082de9ca60749595",
-    "market_calculation_utc": "2026-12-29T07:09:40.372542+00:00",
-    "calendar_calculation_utc": "2026-12-29T11:00:37.582941+00:00",
-    "evaluation_utc": "2026-12-29T11:00:37.582941+00:00",
-    "market_observation_utc": "2026-12-28T21:00:00+00:00",
-    "expected_session": "2026-12-28",
+    "previous_analysis_id": "d1714732ab6ff5dc526f",
+    "previous_verified_publication_utc": "2026-12-29T11:01:07+00:00",
+    "previous_verified_id": "d1714732ab6ff5dc526f",
+    "market_calculation_utc": "2026-12-30T07:34:34.221100+00:00",
+    "calendar_calculation_utc": "2026-12-30T07:34:34.221100+00:00",
+    "evaluation_utc": "2026-12-30T07:34:34.221100+00:00",
+    "market_observation_utc": "2026-12-29T21:00:00+00:00",
+    "expected_session": "2026-12-29",
     "news": {
       "rss": "CHECKED",
       "sec_checked": [
@@ -43,28 +45,14 @@
         "CEG",
         "NRG"
       ],
-      "captured_utc": "2026-12-29T11:00:08.975389+00:00",
+      "captured_utc": "2026-12-30T07:33:03.388047+00:00",
       "events": [
-        {
-          "symbol": "VST",
-          "source": "SEC",
-          "event": "8-K",
-          "observed": "2026-12-22T22:16:15+00:00",
-          "id": "2c15ca223b39fa8b5065"
-        },
         {
           "symbol": "NRG",
           "source": "SEC",
           "event": "8-K",
           "observed": "2026-12-23T12:30:25+00:00",
           "id": "6d62a39e6c3b790fe19a"
-        },
-        {
-          "symbol": "CEG",
-          "source": "SEC",
-          "event": "8-K",
-          "observed": "2026-12-22T22:19:32+00:00",
-          "id": "75285954b9f434dfe5ba"
         },
         {
           "symbol": "CRDO",
@@ -76,7 +64,7 @@
       ],
       "classification": "METADATA_ONLY_UNREVIEWED",
       "coverage": "PARTIAL",
-      "calendar_last_attempt_utc": "2026-12-29T11:00:02.131682+00:00"
+      "calendar_last_attempt_utc": "2026-12-30T07:25:06.282553+00:00"
     },
     "issues": [],
     "live": false,
@@ -90,71 +78,71 @@
     ],
     "engine_clocks": {
       "SRE": {
-        "calculated_utc": "2026-12-29T11:00:37.582941+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "captured_utc": null,
         "observation_session": null,
         "status": "BLOCKED"
       },
       "PED": {
-        "calculated_utc": "2026-12-29T07:09:40.372542+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "captured_utc": "2026-12-16T11:31:05.765046+00:00",
         "observation_session": null,
         "status": "EXECUTED_FORWARD_LOCK_REVIEW"
       },
       "PRR": {
-        "calculated_utc": "2026-12-29T07:09:40.372542+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "captured_utc": "2026-12-16T11:31:05.765046+00:00",
         "observation_session": "2026-12-16",
         "status": "EXECUTED_ARCHIVAL_EVIDENCE"
       },
       "ILE": {
-        "calculated_utc": "2026-12-29T07:09:40.372542+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "captured_utc": null,
         "observation_session": null,
         "status": "PARTIAL_ANCHORS"
       },
       "ERE": {
-        "calculated_utc": "2026-12-29T07:09:40.372542+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "captured_utc": null,
         "observation_session": null,
         "status": "BLOCKED"
       },
       "DDR": {
-        "calculated_utc": "2026-12-29T07:09:40.372542+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "captured_utc": null,
         "observation_session": null,
         "status": "EXECUTED_EVIDENCE_INCOMPLETE"
       },
       "RCCC": {
-        "calculated_utc": "2026-12-29T07:09:40.372542+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "captured_utc": "2026-12-16T11:32:31.890219+00:00",
         "observation_session": "2026-09-01",
         "status": "EXECUTED_ARCHIVAL_REPLAY"
       },
       "C1": {
-        "calculated_utc": "2026-12-29T07:09:40.372542+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "status": "EXECUTED_DAILY_PROXY",
         "timing": "Individual component rows or market_times; null if unavailable"
       },
       "C2": {
-        "calculated_utc": "2026-12-29T07:09:40.372542+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "status": "EXECUTED_SECTOR_SCAN",
         "timing": "Individual component rows or market_times; null if unavailable"
       },
       "C3": {
-        "calculated_utc": "2026-12-29T07:09:40.372542+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "status": "EXECUTED_DAILY_PROXY",
         "timing": "Individual component rows or market_times; null if unavailable"
       },
       "C4": {
-        "calculated_utc": "2026-12-29T07:09:40.372542+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "status": "BLOCKED",
         "timing": "Individual component rows or market_times; null if unavailable"
       },
       "C5": {
-        "calculated_utc": "2026-12-29T07:09:40.372542+00:00",
+        "calculated_utc": "2026-12-30T07:34:34.221100+00:00",
         "status": "RESEARCH_ONLY",
-        "capture_utc": "2026-12-29T11:00:08.975389+00:00",
+        "capture_utc": "2026-12-30T07:33:03.388047+00:00",
         "latest_metadata_utc": "2026-12-23T21:06:31+00:00"
       }
     },
@@ -165,29 +153,29 @@
     "scheduled_task": "ICA-Central-Research-Daily",
     "case_DDR_CRDO": "Original observation 2026-12-15, computed 2026-12-16, ID 4a3bec6d67326c9c4216: LE_60, REVERSAL_CONFIRMING proxy, EVIDENCE_INCOMPLETE. No validated entry."
   },
-  "analysis_id": "d1714732ab6ff5dc526f",
-  "generated_utc": "2026-12-29T11:00:08.986805+00:00",
-  "ica_daily_data_utc": "2026-12-28T21:00:00+00:00",
+  "analysis_id": "af899402db4c148bed5d",
+  "generated_utc": "2026-12-30T07:34:02.205992+00:00",
+  "ica_daily_data_utc": "2026-12-29T21:00:00+00:00",
   "ica_freshness": "COMPLETED_SESSION_ONLY",
-  "mfi_latest_market_bar_utc": "2026-12-29T01:00:00+00:00",
-  "mfi_latest_capture_utc": "2026-12-29T07:08:42.349359+00:00",
+  "mfi_latest_market_bar_utc": "2026-12-30T01:00:00+00:00",
+  "mfi_latest_capture_utc": "2026-12-30T07:32:42.806098+00:00",
   "mfi_authority": "SHADOW",
   "production": "NO_GO",
   "validated_opportunities": 0,
   "pre_earnings": {
-    "confirmed": 10,
-    "estimated": 326,
-    "screen_price_only": 83,
-    "screen_due": 83,
-    "review_due": 22,
+    "confirmed": 9,
+    "estimated": 325,
+    "screen_price_only": 87,
+    "screen_due": 87,
+    "review_due": 48,
     "full_reviews": 0,
-    "unknown": 25,
+    "unknown": 32,
     "universe": 509,
-    "issuer_history_8plus": 54,
+    "issuer_history_8plus": 56,
     "price_windows_8plus": 4,
-    "screen_with_financials": 12,
-    "screen_issuers": 83,
-    "review_issuers": 22,
+    "screen_with_financials": 0,
+    "screen_issuers": 87,
+    "review_issuers": 48,
     "screen_complete": 0
   },
   "ddr_current_252": 70,
