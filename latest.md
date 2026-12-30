@@ -1,8 +1,8 @@
 # ICA + MFI Central
 
-Analiză: af899402db4c148bed5d
+Analiză: 1528e0a3bfb673d50eba
 
-Generată UTC: 2026-12-30T07:34:02.205992+00:00
+Generată UTC: 2026-12-30T11:01:38.793116+00:00
 
 Ultima bară UTC: 2026-12-29T21:00:00+00:00 · COMPLETED_SESSION_ONLY
 
@@ -10,8 +10,8 @@ Piață: NEDETERMINAT. Acoperire: 525 instrumente.
 
 ICA Central experimental. Rezultatele și blocajele individuale sunt în combined.json. MFI în SHADOW. Nu există oportunități validate. Validarea economică este blocată.
 
-Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00, 22:20. Mod MARKET_REFRESH.
-SchimbÄƒri faÈ›Äƒ de analiza precedentÄƒ Â· new_opportunities 0, lost_opportunities 0, improvements 14, deteriorations 2, verdict_changes 31, calendar_changes 42, new_events 14, new_disclosures 0
+Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00, 22:20. Mod RECALCULATED_WITHOUT_NEW_SESSION.
+SchimbÄƒri faÈ›Äƒ de analiza precedentÄƒ Â· new_opportunities 0, lost_opportunities 0, improvements 0, deteriorations 0, verdict_changes 0, calendar_changes 0, new_events 0, new_disclosures 0
 
 PRE-EARNINGS · 30 sesiuni viitoare · {'confirmed': 9, 'estimated': 325, 'issuers': 332, 'by_status': {'CONFIRMED': 9, 'ESTIMATED': 308, 'HISTORICAL_ESTIMATE': 16, 'PROJECTED': 1}, 'today_excluded': 0}
 Detalii, acoperire și riscuri în combined.json. NO-GO.
