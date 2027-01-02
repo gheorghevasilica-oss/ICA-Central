@@ -1,8 +1,8 @@
 # ICA + MFI Central
 
-Analiză: ba08f0c61821e23bee4b
+Analiză: 097237c86539c20340b5
 
-Generată UTC: 2027-01-01T11:00:08.620364+00:00
+Generată UTC: 2027-01-02T07:04:28.499212+00:00
 
 Ultima bară UTC: 2026-12-31T21:00:00+00:00 · COMPLETED_SESSION_ONLY
 
@@ -10,13 +10,13 @@ Piață: NEDETERMINAT. Acoperire: 525 instrumente.
 
 ICA Central experimental. Rezultatele și blocajele individuale sunt în combined.json. MFI în SHADOW. Nu există oportunități validate. Validarea economică este blocată.
 
-Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00. Mod SELECTIVE_REFRESH.
-SchimbÄƒri faÈ›Äƒ de analiza precedentÄƒ Â· new_opportunities 0, lost_opportunities 0, improvements 0, deteriorations 0, verdict_changes 4, calendar_changes 23, new_events 8, new_disclosures 0
+Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00. Mod RECALCULATED_WITHOUT_NEW_SESSION.
+SchimbÄƒri faÈ›Äƒ de analiza precedentÄƒ Â· new_opportunities 0, lost_opportunities 0, improvements 0, deteriorations 0, verdict_changes 3, calendar_changes 23, new_events 13, new_disclosures 0
 
-PRE-EARNINGS · 30 sesiuni viitoare · {'confirmed': 10, 'estimated': 327, 'issuers': 336, 'by_status': {'CONFIRMED': 10, 'ESTIMATED': 297, 'HISTORICAL_ESTIMATE': 29, 'PROJECTED': 1}, 'today_excluded': 0}
+PRE-EARNINGS · 30 sesiuni viitoare · {'confirmed': 10, 'estimated': 323, 'issuers': 332, 'by_status': {'CONFIRMED': 10, 'ESTIMATED': 297, 'HISTORICAL_ESTIMATE': 25, 'PROJECTED': 1}, 'today_excluded': 0}
 Detalii, acoperire și riscuri în combined.json. NO-GO.
 
-Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curentă D-0. 86 emitenți cu screening de preț în D-22…D-18. Analize complete 0.
+Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curentă D-0. 85 emitenți cu screening de preț în D-22…D-18. Analize complete 0.
 
 | Simbol | Data | Statut | Sesiuni | Etapă | Verdict de cercetare |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | MMM | 2027-01-19 | ESTIMATED | 11 | CONDITIONAL_MONITOR | WAIT |
 | SPCX | 2027-01-19 | ESTIMATED | 11 | CONDITIONAL_MONITOR | REJECT |
 | UAL | 2027-01-19 | ESTIMATED | 11 | CONDITIONAL_MONITOR | WAIT |
-| CACI | 2027-01-20 | ESTIMATED | 12 | CONDITIONAL_MONITOR | WAIT |
+| CACI | 2027-01-20 | ESTIMATED | 12 | CONDITIONAL_MONITOR | REJECT |
 | HAL | 2027-01-20 | ESTIMATED | 12 | CONDITIONAL_MONITOR | WAIT |
 | KEY | 2027-01-20 | CONFIRMED | 12 | CONDITIONAL_MONITOR | WAIT |
 | KMI | 2027-01-20 | ESTIMATED | 12 | CONDITIONAL_MONITOR | WAIT |
@@ -122,7 +122,6 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | NCLH | 2027-01-28 | HISTORICAL_ESTIMATE | 18 | SCREEN_AND_HANDOFF | REJECT |
 | NOK | 2027-01-28 | ESTIMATED | 18 | SCREEN_AND_HANDOFF | WAIT |
 | PG | 2027-01-28 | ESTIMATED | 18 | SCREEN_AND_HANDOFF | WAIT |
-| RKT | 2027-01-28 | HISTORICAL_ESTIMATE | 18 | SCREEN_AND_HANDOFF | REJECT |
 | TMUS | 2027-01-28 | ESTIMATED | 18 | SCREEN_AND_HANDOFF | WAIT |
 | VLO | 2027-01-28 | ESTIMATED | 18 | SCREEN_AND_HANDOFF | WAIT |
 | AON | 2027-01-29 | ESTIMATED | 19 | SCREEN | WAIT |
@@ -242,9 +241,7 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | NDAQ | 2027-02-04 | ESTIMATED | 23 | EARLY | WAIT |
 | NET | 2027-02-04 | HISTORICAL_ESTIMATE | 23 | EARLY | WAIT |
 | NSC | 2027-02-04 | ESTIMATED | 23 | EARLY | WAIT |
-| NTRA | 2027-02-04 | HISTORICAL_ESTIMATE | 23 | EARLY | WAIT |
 | PH | 2027-02-04 | ESTIMATED | 23 | EARLY | WAIT |
-| Q | 2027-02-04 | HISTORICAL_ESTIMATE | 23 | EARLY | WAIT |
 | QLYS | 2027-02-04 | ESTIMATED | 23 | EARLY | WAIT |
 | RBLX | 2027-02-04 | ESTIMATED | 23 | EARLY | WAIT |
 | RCL | 2027-02-04 | ESTIMATED | 23 | EARLY | WAIT |
@@ -341,7 +338,6 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | TWLO | 2027-02-11 | ESTIMATED | 28 | EARLY | WAIT |
 | VRTX | 2027-02-11 | ESTIMATED | 28 | EARLY | WAIT |
 | ZTS | 2027-02-11 | ESTIMATED | 28 | EARLY | WAIT |
-| CRWV | 2027-02-12 | HISTORICAL_ESTIMATE | 29 | EARLY | WAIT |
 | MRNA | 2027-02-12 | ESTIMATED | 29 | EARLY | WAIT |
 | VYLR | 2027-02-12 | PROJECTED | 29 | EARLY | WAIT |
 | CDNS | 2027-02-16 | ESTIMATED | 30 | EARLY | WAIT |
