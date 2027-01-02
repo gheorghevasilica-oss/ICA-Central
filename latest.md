@@ -1,8 +1,8 @@
 # ICA + MFI Central
 
-Analiză: 097237c86539c20340b5
+Analiză: 05778956932e2059f661
 
-Generată UTC: 2027-01-02T07:04:28.499212+00:00
+Generată UTC: 2027-01-02T14:00:08.686160+00:00
 
 Ultima bară UTC: 2026-12-31T21:00:00+00:00 · COMPLETED_SESSION_ONLY
 
@@ -10,13 +10,13 @@ Piață: NEDETERMINAT. Acoperire: 525 instrumente.
 
 ICA Central experimental. Rezultatele și blocajele individuale sunt în combined.json. MFI în SHADOW. Nu există oportunități validate. Validarea economică este blocată.
 
-Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00. Mod RECALCULATED_WITHOUT_NEW_SESSION.
-SchimbÄƒri faÈ›Äƒ de analiza precedentÄƒ Â· new_opportunities 0, lost_opportunities 0, improvements 0, deteriorations 0, verdict_changes 3, calendar_changes 23, new_events 13, new_disclosures 0
+Date de Ã®nchidere, fÄƒrÄƒ cotaÈ›ii live. Program Luxemburg 08:00, 12:00, 15:00, 18:00, 21:00. Mod SELECTIVE_REFRESH.
+SchimbÄƒri faÈ›Äƒ de analiza precedentÄƒ Â· new_opportunities 0, lost_opportunities 0, improvements 0, deteriorations 0, verdict_changes 1, calendar_changes 19, new_events 8, new_disclosures 0
 
-PRE-EARNINGS · 30 sesiuni viitoare · {'confirmed': 10, 'estimated': 323, 'issuers': 332, 'by_status': {'CONFIRMED': 10, 'ESTIMATED': 297, 'HISTORICAL_ESTIMATE': 25, 'PROJECTED': 1}, 'today_excluded': 0}
+PRE-EARNINGS · 30 sesiuni viitoare · {'confirmed': 10, 'estimated': 321, 'issuers': 330, 'by_status': {'CONFIRMED': 10, 'ESTIMATED': 278, 'HISTORICAL_ESTIMATE': 42, 'PROJECTED': 1}, 'today_excluded': 0}
 Detalii, acoperire și riscuri în combined.json. NO-GO.
 
-Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curentă D-0. 85 emitenți cu screening de preț în D-22…D-18. Analize complete 0.
+Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curentă D-0. 87 emitenți cu screening de preț în D-22…D-18. Analize complete 0.
 
 | Simbol | Data | Statut | Sesiuni | Etapă | Verdict de cercetare |
 |---|---|---|---|---|---|
@@ -49,6 +49,7 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | SCHW | 2027-01-20 | ESTIMATED | 12 | CONDITIONAL_MONITOR | WAIT |
 | TEL | 2027-01-20 | ESTIMATED | 12 | CONDITIONAL_MONITOR | WAIT |
 | TFC | 2027-01-20 | ESTIMATED | 12 | CONDITIONAL_MONITOR | WAIT |
+| WAB | 2027-01-20 | HISTORICAL_ESTIMATE | 12 | CONDITIONAL_MONITOR | REJECT |
 | BLK | 2027-01-21 | ESTIMATED | 13 | CONDITIONAL_MONITOR | WAIT |
 | NFLX | 2027-01-21 | ESTIMATED | 13 | CONDITIONAL_MONITOR | WAIT |
 | PLD | 2027-01-21 | ESTIMATED | 13 | CONDITIONAL_MONITOR | WAIT |
@@ -181,6 +182,7 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | GEHC | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
 | GOOG | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
 | GOOGL | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
+| HLT | 2027-02-03 | HISTORICAL_ESTIMATE | 22 | SCREEN | WAIT |
 | JCI | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
 | LLY | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
 | MCK | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
@@ -191,6 +193,7 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | ORLY | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
 | PSX | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
 | QCOM | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
+| SN | 2027-02-03 | HISTORICAL_ESTIMATE | 22 | SCREEN | WAIT |
 | SNAP | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
 | TENB | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
 | UBER | 2027-02-03 | ESTIMATED | 22 | SCREEN | WAIT |
@@ -277,6 +280,7 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | CLF | 2027-02-08 | ESTIMATED | 25 | EARLY | REJECT |
 | DT | 2027-02-08 | ESTIMATED | 25 | EARLY | WAIT |
 | LSCC | 2027-02-08 | HISTORICAL_ESTIMATE | 25 | EARLY | WAIT |
+| MCD | 2027-02-08 | HISTORICAL_ESTIMATE | 25 | EARLY | WAIT |
 | ON | 2027-02-08 | ESTIMATED | 25 | EARLY | WAIT |
 | WAT | 2027-02-08 | ESTIMATED | 25 | EARLY | WAIT |
 | AIG | 2027-02-09 | HISTORICAL_ESTIMATE | 26 | EARLY | WAIT |
@@ -288,30 +292,23 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | EW | 2027-02-09 | HISTORICAL_ESTIMATE | 26 | EARLY | WAIT |
 | FISV | 2027-02-09 | HISTORICAL_ESTIMATE | 26 | EARLY | WAIT |
 | GILD | 2027-02-09 | HISTORICAL_ESTIMATE | 26 | EARLY | WAIT |
+| HUM | 2027-02-09 | HISTORICAL_ESTIMATE | 26 | EARLY | WAIT |
 | KO | 2027-02-09 | HISTORICAL_ESTIMATE | 26 | EARLY | WAIT |
 | MAR | 2027-02-09 | HISTORICAL_ESTIMATE | 26 | EARLY | WAIT |
+| SHOP | 2027-02-09 | HISTORICAL_ESTIMATE | 26 | EARLY | WAIT |
 | SPGI | 2027-02-09 | HISTORICAL_ESTIMATE | 26 | EARLY | WAIT |
 | WELL | 2027-02-09 | HISTORICAL_ESTIMATE | 26 | EARLY | WAIT |
-| ALB | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
+| ALB | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
 | AMBQ | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
-| APP | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| CSCO | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| EQIX | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| GNRC | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| HLT | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| HUM | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| KHC | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| MCD | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| MLM | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| MSI | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| NI | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| SHOP | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| SN | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| TSEM | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| U | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| VRT | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
-| WAB | 2027-02-10 | ESTIMATED | 27 | EARLY | REJECT |
-| WCN | 2027-02-10 | ESTIMATED | 27 | EARLY | WAIT |
+| APP | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
+| CSCO | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
+| EQIX | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
+| GNRC | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
+| KHC | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
+| MLM | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
+| NI | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
+| VRT | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
+| WCN | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
 | WMB | 2027-02-10 | HISTORICAL_ESTIMATE | 27 | EARLY | WAIT |
 | ABNB | 2027-02-11 | ESTIMATED | 28 | EARLY | WAIT |
 | AEM | 2027-02-11 | ESTIMATED | 28 | EARLY | WAIT |
@@ -330,6 +327,7 @@ Screeningul și analiza sunt parțiale. Tabelul include separat și ziua curent�
 | FROG | 2027-02-11 | ESTIMATED | 28 | EARLY | WAIT |
 | HWM | 2027-02-11 | ESTIMATED | 28 | EARLY | WAIT |
 | IRM | 2027-02-11 | ESTIMATED | 28 | EARLY | WAIT |
+| MSI | 2027-02-11 | HISTORICAL_ESTIMATE | 28 | EARLY | WAIT |
 | NBIS | 2027-02-11 | ESTIMATED | 28 | EARLY | WAIT |
 | NVMI | 2027-02-11 | ESTIMATED | 28 | EARLY | WAIT |
 | PCG | 2027-02-11 | ESTIMATED | 28 | EARLY | WAIT |
